@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="bgM" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#171C26" />
+      <stop offset="100%" stop-color="#0B0D11" />
+    </linearGradient>
+    <linearGradient id="beamM" x1="0%" y1="50%" x2="100%" y2="50%">
+      <stop offset="0%" stop-color="#F59E0B" stop-opacity="0.2" />
+      <stop offset="50%" stop-color="#FBBF24" stop-opacity="0.95" />
+      <stop offset="100%" stop-color="#FB923C" stop-opacity="0.25" />
+    </linearGradient>
+    <linearGradient id="prismFaceM" x1="20%" y1="0%" x2="80%" y2="100%">
+      <stop offset="0%" stop-color="#F8FAFC" stop-opacity="0.95" />
+      <stop offset="55%" stop-color="#94A3B8" stop-opacity="0.45" />
+      <stop offset="100%" stop-color="#334155" stop-opacity="0.3" />
+    </linearGradient>
+  </defs>
+  <!-- Full-bleed solid/gradient background with 15% safe zone padding around prism -->
+  <rect width="512" height="512" fill="url(#bgM)" />
+  <g transform="translate(64,64) scale(0.75)">
+    <path d="M56 302 L226 248 L456 186 L456 238 L226 266 L56 318 Z" fill="url(#beamM)" />
+    <path d="M236 258 L456 268 L456 306 L226 276 Z" fill="#F59E0B" fill-opacity="0.55" />
+    <polygon points="256,96 396,356 116,356" fill="url(#prismFaceM)" stroke="#F8FAFC" stroke-width="10" stroke-linejoin="round" />
+    <polygon points="256,158 318,318 194,318" fill="none" stroke="#F59E0B" stroke-width="6" stroke-linejoin="round" stroke-opacity="0.9" />
+  </g>
+</svg>

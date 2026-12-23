@@ -1,0 +1,70 @@
+appId: com.prismflow.converter
+productName: PrismFlow
+copyright: Copyright © 2026 PrismFlow Studio
+
+directories:
+  output: release
+  buildResources: build
+
+files:
+  - dist/**/*
+  - electron/**/*
+  - public/**/*
+  - server.ts
+  - package.json
+
+# 将 Windows 静态版 ffmpeg.exe / ffprobe.exe 放入 bin/ 目录即可实现离线全能 GPU 硬件加速
+extraResources:
+  - from: bin/
+    to: bin/
+    filter:
+      - "**/*"
+
+win:
+  icon: public/pwa-512x512.png
+  target:
+    - target: appx
+      arch:
+        - x64
+    - target: nsis
+      arch:
+        - x64
+
+# Microsoft Store (MSIX / AppX) 专属配置
+# 请将 identityName 与 publisher 替换为你在微软合作伙伴中心 (Partner Center) 预留的真实信息
+appx:
+  applicationId: PrismFlowApp
+  displayName: PrismFlow 音视频格式转换器
+  identityName: 12345YourPublisher.PrismFlowConverter
+  publisher: CN=00000000-0000-0000-0000-000000000000
+  publisherDisplayName: PrismFlow Studio
+  backgroundColor: "#0B0D11"
+  languages:
+    - zh-CN
+    - en-US
+
+fileAssociations:
+  - ext: mp4
+    name: MP4 Video
+    role: Editor
+  - ext: mkv
+    name: Matroska Video
+    role: Editor
+  - ext: mov
+    name: QuickTime Movie
+    role: Editor
+  - ext: webm
+    name: WebM Video
+    role: Editor
+  - ext: flac
+    name: FLAC Audio
+    role: Editor
+  - ext: mp3
+    name: MP3 Audio
+    role: Editor
+
+nsis:
+  oneClick: false
+  allowToChangeInstallationDirectory: true
+  createDesktopShortcut: true
+  createStartMenuShortcut: true

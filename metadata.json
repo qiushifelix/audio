@@ -1,0 +1,8 @@
+{
+  "name": "PrismFlow",
+  "description": "专业全能音视频格式转换与 GPU 硬件加速转码工作台，支持全格式封装转换、浏览器本地 WebCodecs GPU 加速、无损极速直通、精准体积压缩与批量处理。",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
